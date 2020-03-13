@@ -41,3 +41,32 @@ if the post is successfully created, the post will be located to `${PROJECT_DIR}
 
 
 3. Write your post!
+
+## Collaborating Guide
+
+1. Keep up to date master branch 
+
+```
+$ git pull origin master
+```
+
+2. Create a new branch from master branch
+```
+$ git branch {YOUR_NAME}/{FEATURE_NAME} master
+```
+
+3. Move to the branch
+
+```
+$ git checkout {YOUR_NAME}/{FEATURE_NAME}
+```
+
+4. Write your post
+
+5. Commit and Push from the branch
+
+```
+$ git add *
+$ git commit -m "Some text"
+$ git push -u orign {YOUR_NAME}/{FEATURE_NAME}
+```
